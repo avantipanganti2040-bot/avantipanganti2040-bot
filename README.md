@@ -1,7 +1,6 @@
 # Hi, I'm Avanti Panganti 👋
 
-### Software Development | Data Analytics 
-
+### Computer Science Student | Software Development | Data Analytics 
 I'm a Computer Science student interested in building practical software solutions and exploring the intersection of software development, data analytics, and artificial intelligence.
 
 I enjoy developing applications, working with datasets, and exploring technologies that solve real-world problems.
